@@ -1,9 +1,9 @@
 {
   "baiinfo_public": {
     "failure_reason": null,
-    "last_attempt": "2026-11-28T10:47:54Z",
+    "last_attempt": "2026-11-29T10:54:02Z",
     "last_observation_date": "2026-11-27",
-    "last_success": "2026-11-28T10:47:54Z",
+    "last_success": "2026-11-29T10:54:02Z",
     "mode": "live",
     "rows_fetched": 6,
     "rows_new": 0,
@@ -15,14 +15,14 @@
   },
   "comtrade": {
     "failure_reason": null,
-    "last_attempt": "2026-11-28T10:48:53Z",
+    "last_attempt": "2026-11-29T10:55:02Z",
     "last_observation_date": "2026-09-30",
-    "last_success": "2026-11-28T10:48:53Z",
+    "last_success": "2026-11-29T10:55:02Z",
     "mode": "live",
     "rows_fetched": 56,
-    "rows_new": 6,
+    "rows_new": 0,
     "rows_rejected": [
-      "15 row(s): jump > 3.0x vs last stored value"
+      "14 row(s): jump > 3.0x vs last stored value"
     ],
     "rows_revised": 0,
     "rows_total": 942,
@@ -31,11 +31,11 @@
   },
   "ecb_fx": {
     "failure_reason": null,
-    "last_attempt": "2026-11-28T10:55:59Z",
+    "last_attempt": "2026-11-29T11:03:00Z",
     "last_observation_date": "2026-11-27",
-    "last_success": "2026-11-28T10:55:59Z",
+    "last_success": "2026-11-29T11:03:00Z",
     "mode": "live",
-    "rows_fetched": 30,
+    "rows_fetched": 29,
     "rows_new": 0,
     "rows_rejected": [],
     "rows_revised": 0,
@@ -45,9 +45,9 @@
   },
   "nbs_10day": {
     "failure_reason": null,
-    "last_attempt": "2026-11-28T10:48:26Z",
+    "last_attempt": "2026-11-29T10:54:32Z",
     "last_observation_date": "2026-11-20",
-    "last_success": "2026-11-28T10:48:26Z",
+    "last_success": "2026-11-29T10:54:32Z",
     "mode": "live",
     "rows_fetched": 12,
     "rows_new": 0,
