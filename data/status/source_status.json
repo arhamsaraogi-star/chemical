@@ -1,12 +1,12 @@
 {
   "baiinfo_public": {
     "failure_reason": null,
-    "last_attempt": "2026-12-29T09:56:10Z",
+    "last_attempt": "2026-12-29T18:16:19Z",
     "last_observation_date": "2026-12-29",
-    "last_success": "2026-12-29T09:56:10Z",
+    "last_success": "2026-12-29T18:16:19Z",
     "mode": "live",
     "rows_fetched": 6,
-    "rows_new": 6,
+    "rows_new": 0,
     "rows_rejected": [],
     "rows_revised": 0,
     "rows_total": 360,
@@ -15,39 +15,44 @@
   },
   "comtrade": {
     "failure_reason": null,
-    "last_attempt": "2026-12-29T09:57:30Z",
+    "last_attempt": "2026-12-29T18:17:31Z",
     "last_observation_date": "2026-10-31",
-    "last_success": "2026-12-29T09:57:30Z",
+    "last_success": "2026-12-29T18:17:31Z",
     "mode": "live",
-    "rows_fetched": 46,
-    "rows_new": 4,
+    "rows_fetched": 40,
+    "rows_new": 0,
     "rows_rejected": [
-      "11 row(s): jump > 3.0x vs last stored value"
+      "9 row(s): jump > 3.0x vs last stored value"
     ],
     "rows_revised": 0,
     "rows_total": 946,
-    "status": "ok",
-    "warnings": []
+    "status": "partial",
+    "warnings": [
+      "202606 Turkey: HTTPSConnectionPool(host='comtradeapi.un.org', port=443): Read timed out. (read timeout=60)",
+      "202606 Indonesia rdye: HTTP 500",
+      "202607 Turkey: HTTPSConnectionPool(host='comtradeapi.un.org', port=443): Read timed out. (read timeout=60)",
+      "202607 Thailand: HTTPSConnectionPool(host='comtradeapi.un.org', port=443): Read timed out. (read timeout=60)"
+    ]
   },
   "ecb_fx": {
     "failure_reason": null,
-    "last_attempt": "2026-12-29T10:11:10Z",
-    "last_observation_date": "2026-12-28",
-    "last_success": "2026-12-29T10:11:10Z",
+    "last_attempt": "2026-12-29T19:18:45Z",
+    "last_observation_date": "2026-12-29",
+    "last_success": "2026-12-29T19:18:45Z",
     "mode": "live",
-    "rows_fetched": 27,
-    "rows_new": 0,
+    "rows_fetched": 28,
+    "rows_new": 1,
     "rows_rejected": [],
     "rows_revised": 0,
-    "rows_total": 1019,
+    "rows_total": 1020,
     "status": "ok",
     "warnings": []
   },
   "nbs_10day": {
     "failure_reason": null,
-    "last_attempt": "2026-12-29T09:56:41Z",
+    "last_attempt": "2026-12-29T18:16:50Z",
     "last_observation_date": "2026-12-20",
-    "last_success": "2026-12-29T09:56:41Z",
+    "last_success": "2026-12-29T18:16:50Z",
     "mode": "live",
     "rows_fetched": 12,
     "rows_new": 0,
